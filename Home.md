@@ -1,4 +1,6 @@
-# Aris Studio 使用文档
+# ！ 注意： 在 [ArisStudio.0.2.23](https://github.com/Tualin14/ArisStudio/releases/tag/ArisStudio.0.2.23) 版本之后包裹文本的 `'` 更改为 `
+
+# 0.2 Aris Studio 使用文档
 
 1. 在根目录 0Txt 文件夹中建立 .txt 文件，并编写脚本
 2. 将脚本名称填入 Load 上面的输入框中，并点击 Load 加载脚本

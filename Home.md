@@ -5,8 +5,6 @@
 1. 在根目录 0Txt 文件夹中建立 .txt 文件，并编写脚本
 2. 将脚本名称填入 Load 上面的输入框中，并点击 Load 加载脚本
 
-# [可视化](https://github.com/sanmusen214/arisstudio-blockly)
-
 # 快捷键
 
 打开 Debug 窗口后仅关闭 Debug 窗口命令可用
@@ -50,12 +48,13 @@
     - spr1.png
     - ...
 
-## ANDROID
+## ~ANDROID~
 
-- `/Android/data/com.dzaaaaaa.ArisStudio/files`
-  - 0Txt 存放脚本
-  - Data 素材文件, 内容同上
+- ~`/Android/data/com.dzaaaaaa.ArisStudio/files`~
+  - ~0Txt 存放脚本~
+  - ~Data 素材文件, 内容同上~
 
-# vscode 辅助脚本编写插件
+# 辅助工具
 
-> vscode 插件搜 [ArisStudio command](https://marketplace.visualstudio.com/items?itemName=dzaaaaaa.baplayer-command)
+- [可视化写脚本（推荐）](https://github.com/sanmusen214/arisstudio-blockly)
+- vscode 辅助脚本编写插件 [ArisStudio command](https://marketplace.visualstudio.com/items?itemName=dzaaaaaa.baplayer-command)

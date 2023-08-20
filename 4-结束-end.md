@@ -1,6 +1,8 @@
 # 播放完成动画
 
-- `end finish '{content}'`
+```
+end finish `{content}`
+```
 
 # 播放继续动画
 

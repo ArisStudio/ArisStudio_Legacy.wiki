@@ -1,5 +1,3 @@
-# ！注意： 在 [ArisStudio.0.2.23](https://github.com/Tualin14/ArisStudio/releases/tag/ArisStudio.0.2.23) 版本之后包裹文本的 `'` 更改为 `
-
 # 0.2 Aris Studio 使用文档 [Read Documentation in English](https://github.com/kiraio-moe/ArisStudio/wiki "Read Documentation in English")
 
 1. 在根目录 0Txt 文件夹中建立 .txt 文件，并编写脚本
@@ -48,11 +46,11 @@
     - spr1.png
     - ...
 
-## ~ANDROID~
+## ~~ANDROID~~
 
-- ~`/Android/data/com.dzaaaaaa.ArisStudio/files`~
-  - ~0Txt 存放脚本~
-  - ~Data 素材文件, 内容同上~
+- ~~`/Android/data/com.dzaaaaaa.ArisStudio/files`~~
+  - ~~0Txt 存放脚本~~
+  - ~~Data 素材文件, 内容同上~~
 
 # 辅助工具
 
